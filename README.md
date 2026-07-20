@@ -1,7 +1,7 @@
 # Market Risk Reporting
 
 A project built around SQL and Python: pulling data out of a database,
-computing some standard risk numbers, and turning it into a report.
+computing some standard risk numbers, and turning it into a graphical report.
 
 ## What it does
 
@@ -60,8 +60,7 @@ which matches what the PnL charts already show.
 
 The FX Desk barely shows up in any chart, since position sizes are randomly
 generated without adjusting for the fact that EUR/USD trades near 1.05–1.10
-while a stock like Apple trades near $200. Left as-is rather than fixed —
-worth flagging as a known gap in the data.
+while a stock like Apple trades near $200. 
 
 ## Running it
 
